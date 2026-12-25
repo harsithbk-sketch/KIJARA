@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <defs>
+    <radialGradient id="tglow" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#C8A45B" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#C8A45B" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#100F0D" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="tgold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F0D99B"/>
+      <stop offset="55%" stop-color="#C8A45B"/>
+      <stop offset="100%" stop-color="#7A5F2C"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#C8A45B" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="900" fill="#14120F"/>
+  <rect width="1200" height="900" fill="url(#grid)"/>
+  <rect width="1200" height="900" fill="url(#tglow)"/>
+
+  <!-- Architectural frame -->
+  <rect x="44" y="44" width="1112" height="812" stroke="#C8A45B" stroke-opacity="0.35" stroke-width="1"/>
+  <rect x="60" y="60" width="1080" height="780" stroke="#C8A45B" stroke-opacity="0.18" stroke-width="1"/>
+
+  <!-- Precision Neural / Engineering Astrolabe -->
+  <g transform="translate(600, 450)">
+    <circle r="290" stroke="url(#tgold)" stroke-width="1" stroke-opacity="0.45"/>
+    <circle r="250" stroke="#C8A45B" stroke-width="0.8" stroke-dasharray="6 8" stroke-opacity="0.5"/>
+    <circle r="196" stroke="url(#tgold)" stroke-width="1.2" stroke-opacity="0.7"/>
+    <circle r="136" stroke="#F0D99B" stroke-width="0.8" stroke-opacity="0.35"/>
+
+    <!-- Octagram / Knowledge Compass -->
+    <rect x="-138" y="-138" width="276" height="276" stroke="url(#tgold)" stroke-width="1.2" stroke-opacity="0.65"/>
+    <rect x="-138" y="-138" width="276" height="276" transform="rotate(45)" stroke="url(#tgold)" stroke-width="1.2" stroke-opacity="0.55"/>
+
+    <!-- Connected Circuit Nodes -->
+    <g stroke="#F0D99B" stroke-opacity="0.55" stroke-width="1">
+      <line x1="-290" y1="0" x2="-196" y2="0"/>
+      <line x1="196" y1="0" x2="290" y2="0"/>
+      <line x1="0" y1="-290" x2="0" y2="-196"/>
+      <line x1="0" y1="196" x2="0" y2="290"/>
+      <line x1="-138" y1="-138" x2="-220" y2="-220"/>
+      <line x1="138" y1="-138" x2="220" y2="-220"/>
+      <line x1="-138" y1="138" x2="-220" y2="220"/>
+      <line x1="138" y1="138" x2="220" y2="220"/>
+    </g>
+    <g fill="#F0D99B">
+      <circle cx="0" cy="-290" r="5"/>
+      <circle cx="0" cy="290" r="5"/>
+      <circle cx="-290" cy="0" r="5"/>
+      <circle cx="290" cy="0" r="5"/>
+      <circle cx="-220" cy="-220" r="4"/>
+      <circle cx="220" cy="-220" r="4"/>
+      <circle cx="-220" cy="220" r="4"/>
+      <circle cx="220" cy="220" r="4"/>
+    </g>
+
+    <!-- Center Emblem -->
+    <polygon points="0,-78 68,0 0,78 -68,0" fill="#191714" stroke="url(#tgold)" stroke-width="1.6"/>
+    <path d="M-24 -26 V26 M-24 0 L18 -26 M-8 -10 L22 26" stroke="#F0D99B" stroke-width="2.4" stroke-linecap="square"/>
+  </g>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1100" fill="none">
+  <defs>
+    <linearGradient id="sunsetSky" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#19130A"/>
+      <stop offset="38%" stop-color="#7B5118"/>
+      <stop offset="68%" stop-color="#F4BD48" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#050505"/>
+    </linearGradient>
+    <radialGradient id="sunOrb" cx="62%" cy="54%" r="36%">
+      <stop offset="0%" stop-color="#FFD978" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#F4BD48" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#C58A25" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="900" height="1100" fill="url(#sunsetSky)"/>
+  <rect width="900" height="1100" fill="url(#sunOrb)"/>
+
+  <!-- Distant soaring airplane -->
+  <g transform="translate(650, 260) rotate(-22) scale(0.95)" opacity="0.85">
+    <path d="M-40 2 L-8 -5 L16 -46 L26 -46 L14 -5 L52 -3 C62 -3 68 0 68 2 C68 4 62 7 52 7 L14 9 L26 48 L16 48 L-8 9 L-40 6 L-52 24 L-59 24 L-51 4 L-59 -16 L-52 -16 Z" fill="#11100E"/>
+  </g>
+  <path d="M220 395 Q 430 330, 625 270" stroke="#FFD978" stroke-opacity="0.5" stroke-width="2" stroke-dasharray="6 8"/>
+
+  <!-- Modern city skyline silhouette -->
+  <path d="M0 780 H70 V670 H110 V780 H135 V595 H185 V780 H215 V520 H260 V780 H290 V620 H330 V780 H365 V480 L390 430 L415 480 V780 H455 V610 H500 V780 H535 V540 H585 V780 H620 V640 H665 V780 H705 V515 H760 V780 H795 V600 H845 V780 H900 V1100 H0 Z" fill="#0B0907"/>
+
+  <!-- Foreground traveller silhouette looking toward skyline -->
+  <g transform="translate(270, 740)" fill="#050505">
+    <circle cx="0" cy="-145" r="28"/>
+    <path d="M-38 -110 Q0 -122 38 -110 L52 45 L28 45 L18 220 L-10 220 L-18 55 L-26 220 L-52 220 L-44 45 Z"/>
+    <rect x="58" y="38" width="66" height="106" rx="10" stroke="#C58A25" stroke-opacity="0.35" stroke-width="2"/>
+    <line x1="84" y1="38" x2="84" y2="-16" stroke="#C58A25" stroke-opacity="0.4" stroke-width="4"/>
+  </g>
+</svg>

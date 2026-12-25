@@ -1,0 +1,174 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-obsidian: #050505;
+  --color-charcoal: #11100e;
+  --color-elevated: #171512;
+  --color-gold: #f4bd48;
+  --color-gold-secondary: #c58a25;
+  --color-gold-light: #ffd978;
+  --color-ivory: #e8e2d8;
+  --font-heading: "Montserrat", "Segoe UI", system-ui, sans-serif;
+  --font-sans: "Inter", "Segoe UI", system-ui, sans-serif;
+}
+
+:root {
+  color-scheme: dark;
+  --bg-main: #050505;
+  --bg-secondary: #11100e;
+  --gold-primary: #f4bd48;
+  --gold-secondary: #c58a25;
+  --gold-highlight: #ffd978;
+  --text-primary: #ffffff;
+  --text-secondary: #e8e2d8;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #050505;
+  color: #ffffff;
+}
+
+body {
+  background-color: #050505;
+  color: #ffffff;
+  font-family: "Inter", "Segoe UI", system-ui, sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, .font-heading {
+  font-family: "Montserrat", "Segoe UI", system-ui, sans-serif;
+}
+
+/* Metallic gold text gradient */
+.text-gold-gradient {
+  background: linear-gradient(120deg, #c58a25 0%, #f4bd48 40%, #ffd978 72%, #f4bd48 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Soft ambient golden radial background lighting */
+.gold-ambient-bg {
+  background-image:
+    radial-gradient(ellipse 60% 50% at 75% 40%, rgba(244, 189, 72, 0.14) 0%, rgba(197, 138, 37, 0.04) 45%, transparent 72%),
+    radial-gradient(ellipse 40% 35% at 15% 20%, rgba(197, 138, 37, 0.08) 0%, transparent 70%);
+}
+
+/* Primary metallic gold pill button */
+.btn-gold {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  border-radius: 9999px;
+  background: linear-gradient(115deg, #c58a25 0%, #f4bd48 48%, #ffd978 100%);
+  background-size: 180% auto;
+  color: #0a0907;
+  font-family: "Montserrat", "Segoe UI", system-ui, sans-serif;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-size: 0.72rem;
+  padding: 0.88rem 1.75rem;
+  border: 1px solid rgba(255, 217, 120, 0.7);
+  box-shadow: 0 6px 26px rgba(244, 189, 72, 0.25);
+  transition: background-position 0.45s ease, box-shadow 0.35s ease, transform 0.25s ease;
+}
+
+.btn-gold:hover {
+  background-position: right center;
+  box-shadow: 0 8px 34px rgba(244, 189, 72, 0.42);
+  transform: translateY(-1px);
+}
+
+.btn-gold:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Outline gold pill button */
+.btn-outline-gold {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  border-radius: 9999px;
+  background: rgba(17, 16, 14, 0.65);
+  color: #ffffff;
+  font-family: "Montserrat", "Segoe UI", system-ui, sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-size: 0.72rem;
+  padding: 0.88rem 1.75rem;
+  border: 1px solid rgba(244, 189, 72, 0.45);
+  transition: all 0.3s ease;
+}
+
+.btn-outline-gold:hover {
+  border-color: #ffd978;
+  color: #ffd978;
+  background: rgba(244, 189, 72, 0.08);
+  box-shadow: 0 0 24px rgba(244, 189, 72, 0.18);
+}
+
+/* Premium rounded dark glass card */
+.gold-card {
+  position: relative;
+  border-radius: 1.25rem;
+  background: linear-gradient(180deg, rgba(22, 20, 17, 0.94) 0%, rgba(12, 11, 9, 0.98) 100%);
+  border: 1px solid rgba(244, 189, 72, 0.2);
+  transition: border-color 0.35s ease, box-shadow 0.35s ease, transform 0.3s ease;
+}
+
+.gold-card:hover {
+  border-color: rgba(255, 217, 120, 0.52);
+  box-shadow: 0 20px 52px rgba(0, 0, 0, 0.65), 0 0 30px rgba(244, 189, 72, 0.12);
+}
+
+.gold-input {
+  width: 100%;
+  border-radius: 0.75rem;
+  background: #0c0b09;
+  border: 1px solid rgba(244, 189, 72, 0.24);
+  color: #ffffff;
+  padding: 0.82rem 1rem;
+  font-size: 0.9rem;
+  outline: none;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.gold-input::placeholder {
+  color: rgba(232, 226, 216, 0.45);
+}
+
+.gold-input:focus {
+  border-color: #ffd978;
+  box-shadow: 0 0 0 2px rgba(244, 189, 72, 0.16);
+}
+
+/* Gold scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #050505;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(244, 189, 72, 0.35);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 217, 120, 0.65);
+}
+
+:focus-visible {
+  outline: 2px solid #ffd978;
+  outline-offset: 2px;
+}

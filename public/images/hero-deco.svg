@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" fill="none">
+  <defs>
+    <radialGradient id="goldGlow" cx="50%" cy="46%" r="54%">
+      <stop offset="0%" stop-color="#C8A45B" stop-opacity="0.22"/>
+      <stop offset="45%" stop-color="#C8A45B" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#100F0D" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="goldStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F0D99B" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#C8A45B" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#8A6E35" stop-opacity="0.15"/>
+    </linearGradient>
+    <linearGradient id="archFade" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#F0D99B" stop-opacity="0.65"/>
+      <stop offset="65%" stop-color="#C8A45B" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#C8A45B" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="rayGrad" x1="50%" y1="100%" x2="50%" y2="0%">
+      <stop offset="0%" stop-color="#F0D99B" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#C8A45B" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="900" fill="#100F0D"/>
+  <rect width="1600" height="900" fill="url(#goldGlow)"/>
+
+  <!-- Fine Sunburst Rays -->
+  <g stroke="url(#rayGrad)" stroke-width="1">
+    <line x1="800" y1="880" x2="800" y2="0"/>
+    <line x1="800" y1="880" x2="620" y2="0"/>
+    <line x1="800" y1="880" x2="980" y2="0"/>
+    <line x1="800" y1="880" x2="430" y2="0"/>
+    <line x1="800" y1="880" x2="1170" y2="0"/>
+    <line x1="800" y1="880" x2="210" y2="0"/>
+    <line x1="800" y1="880" x2="1390" y2="0"/>
+    <line x1="800" y1="880" x2="0" y2="140"/>
+    <line x1="800" y1="880" x2="1600" y2="140"/>
+    <line x1="800" y1="880" x2="0" y2="380"/>
+    <line x1="800" y1="880" x2="1600" y2="380"/>
+  </g>
+
+  <!-- Monumental Stepped Art Deco Arches -->
+  <g stroke="url(#archFade)" fill="none">
+    <path d="M180 900 L180 320 L260 220 L800 56 L1340 220 L1420 320 L1420 900" stroke-width="1.4" opacity="0.5"/>
+    <path d="M260 900 L260 350 L330 265 L800 112 L1270 265 L1340 350 L1340 900" stroke-width="1" opacity="0.45"/>
+    <path d="M350 900 L350 390 L410 315 L800 175 L1190 315 L1250 390 L1250 900" stroke-width="0.9" opacity="0.35"/>
+    <path d="M440 900 L440 430 L495 365 L800 245 L1105 365 L1160 430 L1160 900" stroke-width="0.8" opacity="0.28"/>
+  </g>
+
+  <!-- Concentric Horizon Arcs -->
+  <g stroke="url(#goldStroke)" fill="none" opacity="0.3">
+    <circle cx="800" cy="720" r="340" stroke-width="0.8"/>
+    <circle cx="800" cy="720" r="460" stroke-width="0.8" stroke-dasharray="4 8"/>
+    <circle cx="800" cy="720" r="590" stroke-width="0.6"/>
+  </g>
+
+  <!-- Corner Architectural Accents -->
+  <g stroke="#C8A45B" stroke-opacity="0.45" stroke-width="1.2">
+    <path d="M48 48 H172 M48 48 V172 M64 64 H136 M64 64 V136"/>
+    <path d="M1552 48 H1428 M1552 48 V172 M1536 64 H1464 M1536 64 V136"/>
+    <path d="M48 852 H172 M48 852 V728 M64 836 H136 M64 836 V764"/>
+    <path d="M1552 852 H1428 M1552 852 V728 M1536 836 H1464 M1536 836 V764"/>
+  </g>
+
+  <!-- Side Fluted Deco Pillars -->
+  <g stroke="#C8A45B" stroke-opacity="0.2" stroke-width="1">
+    <line x1="96" y1="180" x2="96" y2="720"/>
+    <line x1="112" y1="180" x2="112" y2="720"/>
+    <line x1="128" y1="180" x2="128" y2="720"/>
+    <line x1="1504" y1="180" x2="1504" y2="720"/>
+    <line x1="1488" y1="180" x2="1488" y2="720"/>
+    <line x1="1472" y1="180" x2="1472" y2="720"/>
+  </g>
+
+  <!-- Center Dark Vignette for crisp hero typography -->
+  <radialGradient id="centerCalm" cx="50%" cy="46%" r="38%">
+    <stop offset="0%" stop-color="#100F0D" stop-opacity="0.78"/>
+    <stop offset="100%" stop-color="#100F0D" stop-opacity="0"/>
+  </radialGradient>
+  <ellipse cx="800" cy="420" rx="580" ry="320" fill="url(#centerCalm)"/>
+
+  <!-- Top Diamond Keystone -->
+  <g transform="translate(800, 56)" stroke="#F0D99B" stroke-opacity="0.8" fill="#191714">
+    <polygon points="0,-16 12,0 0,16 -12,0" stroke-width="1.2"/>
+    <polygon points="0,-7 5,0 0,7 -5,0" fill="#C8A45B" stroke="none"/>
+  </g>
+</svg>
